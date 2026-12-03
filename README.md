@@ -143,12 +143,3 @@ node mcp-call.js mobile_launch_app '{\"device\":\"Medium_Phone\",\"packageName\"
 Bu qovluqda Claude Code sessiyası açsan, `.mcp.json` sayəsində Claude mobile-mcp alətlərini görür və telefonu adi dildə verilən əmrlərlə idarə edə bilir, məsələn: *"Wikipedia-da Gəncə məqaləsini aç və ekran şəkli çək"*.
 
 ---
-
-## Problemlər və həlləri
-
-| Problem | Həll |
-|---|---|
-| `adb devices` → `unauthorized` | Emulyatorda "Allow USB debugging?" sualına **Allow** de. Çıxmırsa, emulyatoru soyuq açılışla başlat: `emulator.exe -avd Medium_Phone -no-snapshot-load` |
-| `mobilecli is not available` | Windows 260 simvol yol limiti. Layihəni qısa yola köçür (məs. `C:\qa\mcpappium`) və ya `mobilecli.exe`-ni qısa yola kopyalayıb `MOBILECLI_PATH` mühit dəyişənini həmin fayla yönləndir |
-| Axtarışda ilk hərf itir (`aku`) | Sahə fokus almamış yazılır. Testdəki `typeInto()` bunu həll edir: fokusu gözləyir, yazılanı yoxlayır, səhvdirsə yenidən yazır |
-| `Onlayn Android cihaz yoxdur` | Emulyator açıq deyil və ya hələ tam yüklənməyib |
