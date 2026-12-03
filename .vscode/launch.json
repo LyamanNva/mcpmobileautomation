@@ -1,0 +1,22 @@
+{
+    // F5 ve ya "Run and Debug" panelinden isə salmaq ucun
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Wikipedia E2E testi",
+            "program": "${workspaceFolder}/wikipedia-flow.js",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "MCP aletlerini siyahila",
+            "program": "${workspaceFolder}/list-tools.js",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "wikipedia-mobile-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tools": "node list-tools.js",
+    "test": "node wikipedia-flow.js"
+  },
+  "dependencies": {
+    "@mobilenext/mobile-mcp": "1.0.21",
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}

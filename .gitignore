@@ -1,0 +1,12 @@
+# npm paketleri (npm install ile yeniden qurulur)
+node_modules/
+
+# Ugursuz addimlarin avtomatik ekran sekilleri
+screenshots/FAIL-*.png
+
+# APK fayllari repoya qoyulmur (boyukdur)
+*.apk
+
+# Sistem fayllari
+.DS_Store
+Thumbs.db
